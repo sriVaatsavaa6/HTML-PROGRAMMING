@@ -1,0 +1,174 @@
+<!-- Semantic tags - header, main, footer
+Non Semantic tags - div, span -->
+
+<!-- main tag consists of section, article and aside (aside main content like ads) -->
+<!-- Usually all the elements in html takeup full line, except inline (span is used for that)-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layouts</title>
+</head>
+<body>
+    <header>
+        <pre>Experience  Projects</pre>
+    </header>
+
+    <main>
+        <section>
+            Experience : Google | Microsoft | Netflix
+        </section>
+
+        <section>
+            Projects : Docs | Maps | Photos | Azure
+        </section>
+        
+        <article>
+    <pre>Titled The AI Revolution: Who Will Write the Future?, the video places artificial intelligence in historic al context, comparing it to the Industrial Revolution in terms of reshaping economies and raising the standard of living for all Americans. 
+        
+    It argues that AI has the potential to dramatically improve the ways Americans live, work, and travel, from healthcare and manufacturing to transportation and national security.</pre></article>
+
+    <aside>
+        Made by Google
+    </aside>
+
+    <!-- Inside anchror tag - target  = "_main" can be use to open link in next tab -->
+
+    <a href = "https://google.com" target="_main">Google</a>
+    <br>
+
+
+    <!-- images are now clickable -->
+    <a href = "https://youtube.com" target = "_main"><img src = "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg" alt = "youtube" height="200"></a>
+    </main>
+
+    <!-- All about div tag -->
+    <!-- Div tag acts as a container for all other HTML elements  and div tag has no specific speciality-->
+
+    <div style="color: rgb(255, 0, 0);">
+        <p>The video warns that increased state regulation of artificial intelligence is creating a fragmented regulatory landscape that is difficult for innovators to navigate. Under such a system, companies could face different disclosure requirements, audits, or outright bans depending on where they operate, making it harder for startups and researchers to compete.</p>
+    </div>
+
+    <span>
+    <pre style="background-color: rgb(241, 241, 8);">CEI’s video argues that before the United States can lead globally on artificial intelligence, policymakers must address this domestic challenge. 
+It calls on Congress to consider a temporary moratorium on state-level AI regulation to allow time for lawmakers to study the technology and develop clear rules 
+for interstate commerce that protect consumers while preserving innovation.  </pre>
+    </span>
+
+
+
+    <!-- Lists - Unordered and Ordered list -->
+     <div>
+        <ul>
+            <li>Google</li>
+                <ul>
+                    <li>Youtube</li>
+                    <li>Drive</li>
+                    <li>Maps</li>
+                </ul>
+            <li>Microsoft</li>
+            <li>Amazon</li>
+        </ul>
+
+        <ol type="I">
+            <li>OpenAI</li>
+            <li>Perplexity</li>
+            <li>DeepSeek</li>
+        </ol>
+     </div>
+
+
+    <!-- Tables in HTML (tr,td,th,thead,tbody,caption) colspan is used to merge two columns-->
+
+     <div>
+        <table>
+            <thead>
+            <caption>Student Details</caption>
+            <tr>
+                <!-- colspan is used here  -->
+                <th colspan="2">Information</th>
+            </tr>
+            </thead>
+
+            <tbody style="background-color: rgb(123, 123, 238);">
+            <tr>
+                <td>Akshay</td>
+                <td>097</td>
+            </tr>
+            </tbody>
+            
+        </table>
+     </div>
+
+     <br>
+
+     <!-- FORMS -->
+
+     <!-- Class is use for all group of input as common, id as dfferent, so it can be used seperately -->
+
+     <div>
+        <form action="/action.php">
+            <input type="text" placeholder="Enter name"> <br>
+            <input type = "password" placeholder = "Enter password"> <br>
+            
+
+            <!-- label is mainly used to click directly on options -->
+            <label for="101">
+            <input type = "radio" value = "class XI" name = "class" id="101" >Class XI
+            </label>
+            <br>
+            
+            <input type = "radio" value = "class XII" name = "class" >Class XII
+
+            <br><br>
+
+            <label for="201">
+            <input type="checkbox" value="math" name="subject" id="201">Math
+            </label>
+
+            <label for="202">
+            <input type="checkbox" value="physics" name="subject" id="202">Physics
+            </label>
+
+            <label for="203">
+            <input type="checkbox" value="chemistry" name="subject" id="203">Chemistry
+            </label>
+
+            <label for="204">
+            <input type="checkbox" value="biology" name="subject" id="204">Biology
+            </label>
+
+            <br><br>
+
+            <textarea name="text" placeholder="Enter your feedback" rows="5"></textarea>
+            <br><br><br>
+
+            <!-- Dropdown menu -->
+
+            <select name="city" id="city">
+                <option value="Delhi">Delhi</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Chennai">Chennai</option>
+            </select>
+
+            <br><br>
+
+            <input type="submit" value="submit">
+        </form>
+     </div>
+
+
+     <div>
+        <iframe src="https://netoverse.netlify.app/" width="1000" height="1000"></iframe>
+     </div>
+
+     <br><br>
+
+     <video src = "https://youtu.be/HcOc7P5BMi4?si=6akYfO9l4QPRiN6V" controls loop autoplay></video>
+    <footer>
+        <pre>Copyrights by Akshay Srivatsava</pre>
+    </footer>
+</body>
+</html>
